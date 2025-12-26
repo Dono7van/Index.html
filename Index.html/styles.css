@@ -1,0 +1,93 @@
+* /*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+body {
+    height: 100vh;
+    background-color: rgb(250, 198, 135);
+    padding: 0 12px ;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: none;
+}
+a {
+    text-decoration: none;
+}
+.logo {
+    font-weight: bold;
+    font-size: 24px;
+    color: rgb(96, 66, 29);
+    transition: 0.5s;
+}
+.logo:hover {
+    color: rgb(255, 255, 255);
+}
+.menu ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    align-items: center;
+}
+.menu a {
+    color: #000000;
+    transition: 0.5s;
+}
+.menu a:hover {
+    color: rgb(255, 255, 255);
+}
+.btn {
+    padding: 8px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: rgb(96, 66, 29);
+    color: #000000;
+    transition: 0.5s;
+}
+.btn:hover {
+    color: rgb(255, 255, 255);
+    background-color: rgb(150, 111, 60);
+}
+.home {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin: 20px 0;
+}
+.home h4 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 60px;
+    color: rgb(96, 66, 29);
+}
+.home h1 {
+    font-size: 35px;
+    color: rgb(96, 66, 29);
+    line-height: 1;
+}
+.images {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    filter: contrast(105%)
+}
+.images img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.images img:hover {
+    transform: scale(1.05);
+    transition: 0.5s;
+    cursor: pointer;
+    filter: contrast(110%);
+}
